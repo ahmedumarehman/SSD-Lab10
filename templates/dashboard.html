@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Welcome, {{ session['user'] }} 👋</h2>
+        <p class="message">
+            You’ve successfully logged in using secure coding practices.
+        </p>
+
+        <div style="margin-top: 20px;">
+            <a href="/">🏠 Home</a> |
+            <a href="/logout">🚪 Logout</a>
+        </div>
+
+        <div style="margin-top: 2rem; text-align:left;">
+            <h3 style="color:#0984e3;">Security Features Active:</h3>
+            <ul style="margin-top:10px; line-height:1.8;">
+                <li>✅ Passwords securely hashed with <strong>bcrypt</strong></li>
+                <li>✅ CSRF tokens enabled on all forms</li>
+                <li>✅ Input validation using <strong>WTForms</strong></li>
+                <li>✅ SQL injection prevented with <strong>parameterized queries</strong></li>
+                <li>✅ Session cookies set to <strong>HttpOnly</strong> and <strong>SameSite=Lax</strong></li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>
